@@ -1,1 +1,2 @@
-# automation-dashboard
+# Automation Dashboard
+Dashboard otomatisasi sederhana.
